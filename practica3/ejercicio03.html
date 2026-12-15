@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ejercicio 3: Planes de Computación</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #581c87;
+    }
+
+    .catalogo {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .producto {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 230px;
+    }
+
+    .producto h2 {
+      font-size: 1.25rem;
+      color: #581c87;
+      margin-bottom: 10px;
+    }
+
+    .producto p {
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .precio {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #16a34a;
+      margin-bottom: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #7e22ce;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #581c87;
+    }
+
+    /* Borde verde para destacar el Plan Profesional */
+    .profesional {
+      border: 2px solid #16a34a;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>Planes de Estudio de Computación</h1>
+
+  <section class="catalogo">
+
+    <!-- Plan Básico -->
+    <article class="producto">
+      <div>
+        <h2>Plan Básico</h2>
+        <p>
+          Aprende los fundamentos de HTML y CSS
+          mediante ejercicios prácticos de desarrollo web.
+        </p>
+      </div>
+
+      <div>
+        <div class="precio">$19 / mes</div>
+        <button type="button">Elegir Plan</button>
+      </div>
+    </article>
+
+    <!-- Plan Profesional -->
+    <article class="producto profesional">
+      <div>
+        <h2>Plan Profesional</h2>
+        <p>
+          Aprende programación, diseño web,
+          bases de datos y desarrollo de sistemas.
+        </p>
+      </div>
+
+      <div>
+        <div class="precio">$39 / mes</div>
+        <button type="button">Elegir Plan</button>
+      </div>
+    </article>
+
+    <!-- Plan Empresas -->
+    <article class="producto">
+      <div>
+        <h2>Plan Empresas</h2>
+        <p>
+          Capacitación tecnológica y desarrollo
+          de soluciones informáticas para empresas.
+        </p>
+      </div>
+
+      <div>
+        <div class="precio">$99 / mes</div>
+        <button type="button">Elegir Plan</button>
+      </div>
+    </article>
+
+    <!-- Cuarta tarjeta solicitada por el ingeniero -->
+    <article class="producto">
+      <div>
+        <h2>Plan Estudiante</h2>
+        <p>
+          Ideal para estudiantes que desean aprender
+          programación, HTML y herramientas tecnológicas.
+        </p>
+      </div>
+
+      <div>
+        <div class="precio">$9 / mes</div>
+        <button type="button">Elegir Plan</button>
+      </div>
+    </article>
+
+  </section>
+
+</body>
+</html>

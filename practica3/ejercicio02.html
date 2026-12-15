@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ejercicio 2: Mi Barra de Navegación</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Barra principal usando Flexbox */
+    .navbar {
+      background-color: #581c87;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #d8b4fe;
+      text-decoration: none;
+    }
+
+    /* Menú de navegación */
+    .menu {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .menu a {
+      color: #f3e8ff;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.2s;
+    }
+
+    .menu a:hover {
+      color: #d8b4fe;
+    }
+
+    /* Botón de iniciar sesión */
+    .menu .btn-login {
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .menu .btn-login:hover {
+      background-color: #7dd3fc;
+      color: #0f172a;
+    }
+
+    .contenido {
+      padding: 40px;
+      text-align: center;
+      color: #334155;
+    }
+
+    .contenido h1 {
+      margin-bottom: 15px;
+      color: #581c87;
+    }
+
+    /* Diseño para celulares */
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .menu {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      Josselyn | Computación
+    </a>
+
+    <nav>
+      <ul class="menu">
+
+        <li><a href="index.html">Inicio</a></li>
+
+        <li><a href="ejercicio01.html">Mi Perfil</a></li>
+
+        <li><a href="ejercicio03.html">Productos</a></li>
+
+        <li><a href="ejercicio04.html">Contacto</a></li>
+
+        <li><a href="#" class="btn-login">Iniciar Sesión</a></li>
+
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="contenido">
+
+    <h1>Bienvenidos a mi página web</h1>
+
+    <p>
+      Mi nombre es Josselyn y soy estudiante
+      de la carrera de Computación en la ESPAM MFL.
+    </p>
+
+    <p>
+      En esta práctica estoy aprendiendo a utilizar
+      HTML, CSS y Flexbox para crear páginas web.
+    </p>
+
+  </main>
+
+</body>
+</html>

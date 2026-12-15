@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 3 - HTML y CSS</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #f0f2ff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .contenedor {
+            background-color: white;
+            width: 100%;
+            max-width: 480px;
+            padding: 35px 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            margin-top: 5px;
+        }
+
+        h1 {
+            font-size: 25px;
+            color: #222;
+            margin-bottom: 18px;
+        }
+
+        p {
+            color: #555;
+            font-size: 14px;
+            margin: 12px 0;
+        }
+
+        .boton {
+            display: block;
+            background-color: #3060df;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin: 9px 0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            background-color: #1745b5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Práctica 3 - HTML y CSS</h1>
+
+        <p>Estudiante: Josselyn</p>
+
+        <p>Carrera de Computación - ESPAM MFL</p>
+
+        <a href="ejercicio01.html" class="boton">
+            Ejercicio 1 - Tarjeta de perfil
+        </a>
+
+        <a href="ejercicio02.html" class="boton">
+            Ejercicio 2 - Barra de navegación
+        </a>
+
+        <a href="ejercicio03.html" class="boton">
+            Ejercicio 3 - Cuadrícula de productos
+        </a>
+
+        <a href="ejercicio04.html" class="boton">
+            Ejercicio 4 - Formulario de contacto
+        </a>
+
+    </div>
+
+</body>
+</html>

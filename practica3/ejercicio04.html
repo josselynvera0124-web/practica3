@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ejercicio 4: Mi Formulario de Contacto</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f0e8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .contenedor-form {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 450px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #581c87;
+      text-align: center;
+    }
+
+    .descripcion {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    .campo {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #334155;
+      font-size: 0.9rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #9333ea;
+    }
+
+    .terminos {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 13px;
+      color: #334155;
+    }
+
+    .terminos input {
+      width: auto;
+    }
+
+    .terminos label {
+      display: inline;
+      margin: 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #9333ea;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #581c87;
+    }
+
+    .volver {
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      color: #7e22ce;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor-form">
+
+    <h2>Formulario de Contacto</h2>
+
+    <p class="descripcion">
+      Josselyn - Estudiante de Computación
+      ESPAM MFL
+    </p>
+
+    <form action="#">
+
+      <div class="campo">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre"
+        placeholder="Ingrese su nombre" required>
+      </div>
+
+      <div class="campo">
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo"
+        placeholder="ejemplo@correo.com" required>
+      </div>
+
+      <!-- Campo de teléfono solicitado -->
+      <div class="campo">
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono"
+        placeholder="Ingrese su teléfono" required>
+      </div>
+
+      <div class="campo">
+        <label for="asunto">Motivo de consulta:</label>
+
+        <select id="asunto">
+          <option value="estudios">Información académica</option>
+          <option value="computacion">Computación</option>
+          <option value="tecnologia">Tecnología</option>
+          <option value="otro">Otro asunto</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="mensaje">Mensaje:</label>
+
+        <textarea id="mensaje" rows="4"
+        placeholder="Escriba su mensaje aquí..."
+        required></textarea>
+      </div>
+
+      <!-- Casilla de términos solicitada -->
+      <div class="terminos">
+        <input type="checkbox" id="acepto" required>
+
+        <label for="acepto">
+          Acepto los términos y condiciones
+        </label>
+      </div>
+
+      <button type="submit">Enviar Mensaje</button>
+
+    </form>
+
+    <a href="index.html" class="volver">
+      Volver al inicio
+    </a>
+
+  </div>
+
+</body>
+</html>

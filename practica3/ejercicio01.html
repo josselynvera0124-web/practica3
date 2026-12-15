@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tarjeta de Perfil</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .tarjeta {
+      background-color: white;
+      width: 320px;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-5px);
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #9333ea;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      color: #1f2937;
+    }
+
+    .rol {
+      color: #9333ea;
+      font-weight: bold;
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+
+    .bio {
+      color: #6b7280;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+
+    .redes a {
+      display: block;
+      background-color: #581c87;
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .redes a:hover {
+      background-color: #9333ea;
+    }
+  </style>
+</head>
+
+<body>
+
+  <article class="tarjeta">
+
+    <img  class="avatar">
+
+    <h1>Josselyn Valentina Vera Zambrano</h1>
+
+    <p class="rol">Estudiante de Computación</p>
+
+    <p class="bio">
+      Soy estudiante de la ESPAM MFL.
+      Me interesa la programación, la tecnología
+      y el desarrollo de páginas web.
+    </p>
+
+    <div class="redes">
+      <a href="#">Mi perfil académico</a>
+      <a href="#">Mis proyectos</a>
+      <a href="#">Contacto</a>
+    </div>
+
+  </article>
+
+</body>
+</html>
